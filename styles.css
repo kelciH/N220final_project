@@ -1,0 +1,294 @@
+.content {
+  max-width: 1200px;
+  width: 100%;
+  min-height: 200px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin: 0 auto;
+  flex-direction: column;
+  padding: 10px;
+}
+
+.hero {
+  width: 100%;
+  min-height: 100px;
+  background-color: #466;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 10px;
+}
+
+.heroImg {
+  width: 200px;
+  height: 300px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.heroTitle {
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.btns {
+  width: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.btn {
+  height: 25px;
+  border: solid 3px #466;
+  font-size: 15px;
+}
+
+.genreSelect {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+
+  flex-direction: row;
+}
+
+.movies {
+  width: 100%;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  flex-direction: row;
+}
+
+.drama {
+  width: 100%;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  flex-direction: row;
+  margin: 30px;
+}
+
+.action {
+  width: 100%;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  flex-direction: row;
+}
+
+.comedy {
+  width: 100%;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  flex-direction: row;
+}
+
+.sci_fi {
+  width: 100%;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  flex-direction: row;
+}
+
+.myList {
+  width: 100%;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  flex-direction: row;
+}
+
+.movieBox {
+  width: 200px;
+  height: 300px;
+  border: solid 3px #466;
+  margin: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-direction: column;
+  padding: 5px;
+  transition: width 0.3s ease;
+  transition: height 0.3s ease;
+}
+
+.hover {
+  width: 220px;
+  height: 310px;
+  /* animation: smoothAppear 0.5s ease-out forwards; */
+}
+
+.movieImg {
+  width: 150px;
+  height: 200px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.movieTitle {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.saveBtn {
+  height: 20px;
+  width: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: solid 1.5px #466;
+  background-color: #fff;
+  margin-top: 10px;
+}
+
+.starIcon {
+  width: 15px;
+  height: 15px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-image: url(./movie-posters/star-regular-full.svg);
+}
+
+.starIcon.starFilled {
+  width: 15px;
+  height: 15px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-image: url(./movie-posters/star-solid-full.svg);
+}
+
+input {
+  height: 25px;
+  width: 150px;
+  margin: 20px;
+  border: solid 2px #466;
+}
+
+.popDown {
+  height: 100%;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #000;
+  animation: smoothAppearBackground 0.5s ease-in forwards;
+  opacity: 0.8;
+}
+
+.popDown.closing {
+  animation: smoothDisappearBackground 0.5s ease-out forwards;
+}
+
+.imgHolderPop {
+  min-height: 100px;
+  width: 900px;
+  background-color: #000;
+  border: 2px solid #fff;
+  margin: 30px;
+  position: fixed;
+  top: 25%;
+  z-index: 99;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  color: #fff;
+  font-size: 20px;
+  animation: smoothAppear 0.5s ease-in forwards;
+  padding: 30px;
+}
+
+.imgHolderPop.closing {
+  animation: smoothDisappear 0.5s ease-out forwards;
+}
+
+.detailsHolder {
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-direction: column;
+  text-align: center;
+}
+
+.imgPop {
+  height: 400px;
+  width: 400px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.titlePop {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.esc {
+  position: absolute;
+  top: 20px;
+  left: 15px;
+}
+
+.hidden {
+  display: none;
+}
+
+@keyframes smoothAppear {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes smoothAppearBackground {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes smoothDisappear {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes smoothDisappearBackground {
+  0% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 0;
+  }
+}

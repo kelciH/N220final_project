@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movies</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="content">
+      <div class="hero">
+        <div class="heroImg"></div>
+        <div class="heroTitle"></div>
+        <button class="moreInfo">More Info</button>
+      </div>
+      <h1>Your Movie Selection</h1>
+      <input id="input" type="search" placeholder="Search terms..." />
+      <div class="btns">
+        <button class="btn" id="fullList">Full Lists</button>
+        <div class="genreSelect">
+          <p>Genres:</p>
+          <select name="genres" id="genres">
+            <option value="none">None</option>
+            <option value="Action">Action</option>
+            <option value="Drama">Drama</option>
+            <option value="Comedy">Comedy</option>
+            <option value="Sci-Fi">Sci-Fi</option>
+          </select>
+        </div>
+      </div>
+      <div class="movies">
+        <div class="myList"></div>
+        <div class="action"></div>
+        <div class="drama"></div>
+        <div class="comedy"></div>
+        <div class="sci_fi"></div>
+      </div>
+    </div>
+
+    <div class="popDown hidden"></div>
+
+    <script type="module" src="./js/app.js"></script>
+    <script type="module" src="./js/data.js"></script>
+    <script type="module" src="./js/navigation.js"></script>
+    <script type="module" src="./js/hero.js"></script>
+  </body>
+</html>
